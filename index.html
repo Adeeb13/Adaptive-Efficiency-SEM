@@ -1,0 +1,1268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Adaptive Efficiency & the Self-Evolving Machine</title>
+<meta name="description" content="A unified framework for cognitive self-optimisation at the intersection of Artificial Intelligence and Physics. By Kazi Mahir Adeeb."/>
+<meta property="og:title" content="Adaptive Efficiency & the Self-Evolving Machine"/>
+<meta property="og:description" content="Revolutionary research introducing Adaptive Efficiency (AE) — a formally grounded metric for AI systems that structurally self-improve."/>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Syne:wght@400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500;700&display=swap" rel="stylesheet"/>
+
+<link rel="stylesheet" href="css/base.css"/>
+<link rel="stylesheet" href="css/nav.css"/>
+<link rel="stylesheet" href="css/hero.css"/>
+<link rel="stylesheet" href="css/sections.css"/>
+<link rel="stylesheet" href="css/interactive.css"/>
+</head>
+<body>
+
+<!-- ══ CUSTOM CURSOR ══════════════════════════════════════ -->
+<div id="cursor"></div>
+<div id="cursor-aura"></div>
+
+<!-- ══ BACKGROUND CANVAS ═════════════════════════════════ -->
+<canvas id="hero-canvas"></canvas>
+
+<!-- ══ AURA ORBS ═════════════════════════════════════════ -->
+<div id="aura">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+</div>
+
+<!-- ══ LOADER ════════════════════════════════════════════ -->
+<div id="loader">
+  <div class="loader-emblem">
+    <div class="loader-ring"></div>
+    <div class="loader-ring"></div>
+    <div class="loader-ring"></div>
+    <div class="loader-core"></div>
+  </div>
+  <div class="loader-title">SELF-EVOLVING MACHINE</div>
+  <div class="loader-sub">INITIALISING AE FRAMEWORK</div>
+  <div class="loader-bar-wrap"><div class="loader-bar"></div></div>
+</div>
+
+<!-- ══ NAVIGATION ════════════════════════════════════════ -->
+<nav>
+  <div class="nav-logo" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <div class="nav-logo-title">SEM · AE FRAMEWORK</div>
+    <div class="nav-logo-sub">Adaptive Efficiency in Self-Improving AI</div>
+  </div>
+
+  <div class="nav-links">
+    <button class="nav-link" data-scroll="abstract" data-target="abstract">ABSTRACT</button>
+    <button class="nav-link" data-scroll="machine" data-target="machine">THE MACHINE</button>
+    <button class="nav-link" data-scroll="theorem" data-target="theorem">THEOREM</button>
+    <button class="nav-link" data-scroll="simulation" data-target="simulation">RESULTS</button>
+    <button class="nav-link" data-scroll="calculator" data-target="calculator">CALCULATOR</button>
+    <button class="nav-link" data-scroll="author" data-target="author">AUTHOR</button>
+    <a href="https://arxiv.org" class="nav-paper-btn" target="_blank">READ PAPER ↗</a>
+  </div>
+
+  <button class="nav-toggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <div class="nav-progress"></div>
+</nav>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu">
+  <div class="mobile-link" data-scroll="abstract">Abstract</div>
+  <div class="mobile-link" data-scroll="machine">The Machine</div>
+  <div class="mobile-link" data-scroll="physics">Physics</div>
+  <div class="mobile-link" data-scroll="theorem">Theorem</div>
+  <div class="mobile-link" data-scroll="simulation">Results</div>
+  <div class="mobile-link" data-scroll="calculator">Calculator</div>
+  <div class="mobile-link" data-scroll="author">Author</div>
+</div>
+
+<!-- ══════════════════════════════════════════════════════
+     HERO
+═══════════════════════════════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-badge">
+    <span class="badge-dot"></span>
+    RESEARCH PAPER · AI × PHYSICS · 2025
+  </div>
+
+  <h1 class="hero-headline">
+    Adaptive Efficiency<br/>
+    &amp; the <em>Self-Evolving</em><br/>
+    <span class="amber-word">Machine</span>
+  </h1>
+
+  <p class="hero-subtitle">
+    A unified framework for cognitive self-optimisation at the intersection
+    of Artificial Intelligence and Physics
+  </p>
+
+  <div class="hero-meta-row">
+    <div class="hero-meta-item">
+      <span class="hero-meta-number"><span class="accent" data-counter data-target="105" data-suffix="%">0%</span></span>
+      <span class="hero-meta-label">Relative Performance<br/>Improvement</span>
+    </div>
+    <div class="hero-meta-sep"></div>
+    <div class="hero-meta-item">
+      <span class="hero-meta-number"><span data-counter data-target="1000" data-suffix="">0</span></span>
+      <span class="hero-meta-label">Monte Carlo<br/>Runs</span>
+    </div>
+    <div class="hero-meta-sep"></div>
+    <div class="hero-meta-item">
+      <span class="hero-meta-number"><span data-counter data-target="91" data-suffix=".3%">0%</span></span>
+      <span class="hero-meta-label">Sustained Positive<br/>AE Rate</span>
+    </div>
+    <div class="hero-meta-sep"></div>
+    <div class="hero-meta-item">
+      <span class="hero-meta-number"><span data-counter data-target="50" data-suffix="">0</span></span>
+      <span class="hero-meta-label">Self-Modification<br/>Iterations</span>
+    </div>
+  </div>
+
+  <div class="hero-btns">
+    <button class="btn btn-primary" data-scroll="abstract">
+      Explore the Framework
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+    </button>
+    <button class="btn btn-secondary" data-scroll="machine">
+      View Architecture
+    </button>
+    <button class="btn btn-outline-ice" data-scroll="calculator">
+      AE Calculator
+    </button>
+  </div>
+
+  <div class="scroll-hint">
+    <div class="scroll-line"></div>
+    <span class="scroll-text">SCROLL</span>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════════
+     ABSTRACT
+═══════════════════════════════════════════════════════════ -->
+<section id="abstract" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-number">01 — ABSTRACT</div>
+      <h2 class="section-title">The Paradox at the<br/>Heart of Modern AI</h2>
+      <p class="section-desc">Every physical system confronts a thermodynamic ceiling. AI systems face an analogous architectural one.</p>
+    </div>
+
+    <div class="abstract-grid">
+      <div class="reveal reveal-delay-1">
+        <p class="abstract-text">
+          Every physical system confronts a thermodynamic ceiling. The Second Law of Thermodynamics forbids energy conversion efficiency from exceeding the Carnot limit. Artificial intelligence systems face an analogous
+          <span class="highlight">architectural ceiling</span>: once trained and deployed, their capacity for problem-solving is frozen. The architecture does not grow.
+        </p>
+        <p class="abstract-text" style="margin-top:24px">
+          We introduce <span class="highlight">Adaptive Efficiency (AE)</span>, a formally grounded metric that quantifies precisely this rate of structural self-improvement. Unlike thermodynamic efficiency, bounded above by the Carnot limit, AE applies to open systems that import free energy and export entropy while increasing internal organizational complexity — exactly as <span class="highlight">living systems do</span>.
+        </p>
+        <p class="abstract-text" style="margin-top:24px">
+          The <span class="highlight">Self-Evolving Machine (SEM)</span> is the architectural instantiation of sustained positive AE. Its cognitive engine is grounded in the Darwin-Gödel Machine paradigm, anchored in statistical physics and information theory, drawing precise analogies to Prigogine dissipative structures, Landauer's principle, and Kolmogorov complexity limits.
+        </p>
+
+        <div class="abstract-keywords" style="margin-top:32px">
+          <span class="keyword">Adaptive Efficiency</span>
+          <span class="keyword">Self-Evolving Machine</span>
+          <span class="keyword">Darwin-Gödel Machine</span>
+          <span class="keyword">Non-Equilibrium Thermodynamics</span>
+          <span class="keyword">Landauer Principle</span>
+          <span class="keyword">Kolmogorov Complexity</span>
+          <span class="keyword">Stochastic Simulation</span>
+          <span class="keyword">Open-Ended Learning</span>
+          <span class="keyword">AI Safety</span>
+          <span class="keyword">Evolutionary Computation</span>
+          <span class="keyword">Cognitive Self-Modification</span>
+          <span class="keyword">Statistical Physics</span>
+        </div>
+      </div>
+
+      <div class="abstract-sidebar reveal reveal-delay-2">
+        <div class="abstract-stat-card">
+          <div class="stat-bg">105</div>
+          <div class="stat-main">105<span class="unit">%</span></div>
+          <div class="label label--ice">PROTOTYPE RESULT</div>
+          <p class="stat-desc">Relative performance improvement across 50 self-modification iterations. Static control agent: 0% improvement.</p>
+        </div>
+
+        <div class="abstract-stat-card">
+          <div class="stat-bg">∞</div>
+          <div class="stat-main">AE<span class="unit">(t)</span></div>
+          <div class="label label--amber">CORE METRIC</div>
+          <p class="stat-desc">AE(t) = dC(t)/dt — the instantaneous rate of change of a system's Capability Function. The first metric for structurally self-improving systems.</p>
+        </div>
+
+        <div class="abstract-stat-card">
+          <div class="stat-bg">3</div>
+          <div class="stat-main">3<span class="unit"> LAYERS</span></div>
+          <div class="label label--ice">EVIDENCE</div>
+          <p class="stat-desc">Mathematical theorem with falsifiable predictions, 1,000-run Monte Carlo simulation, and a working prototype achieving 105% improvement.</p>
+        </div>
+
+        <div class="abstract-stat-card" style="background:rgba(34,197,94,0.04);border-color:rgba(34,197,94,0.15)">
+          <div class="stat-main" style="color:#22c55e">Safety<span class="unit" style="color:var(--amber)">⊂</span>Loop</div>
+          <div class="label" style="color:#22c55e">ALIGNMENT DESIGN</div>
+          <p class="stat-desc">Safety constraints embedded as thermodynamic bounds inside the evolution loop — not external overrides. Alignment as physics.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════════════════════
+     PHYSICS GROUNDING
+═══════════════════════════════════════════════════════════ -->
+<section id="physics" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-number">02 — PHYSICAL GROUNDING</div>
+      <h2 class="section-title">Why Self-Improving AI<br/>is a Physics Problem</h2>
+      <p class="section-desc">Three bodies of physics, rarely discussed together, establish the theoretical foundation of the SEM.</p>
+    </div>
+
+    <div class="physics-trio">
+      <div class="physics-card reveal reveal-delay-1">
+        <span class="icon-large">🌀</span>
+        <span class="scientist">Ilya Prigogine · Nobel 1977</span>
+        <h3>Dissipative Structures</h3>
+        <p>Open thermodynamic systems far from equilibrium self-organize into states of higher complexity by importing free energy and exporting entropy. The SEM is a dissipative structure in this precise technical sense — consuming GPU cycles, exporting entropy through discarded modifications.</p>
+        <div class="physics-formula">dS<sub>system</sub>/dt &lt; 0 while dS<sub>total</sub>/dt ≥ 0</div>
+      </div>
+
+      <div class="physics-card reveal reveal-delay-2">
+        <span class="icon-large">⚡</span>
+        <span class="scientist">Rolf Landauer · IBM 1961</span>
+        <h3>Landauer's Principle</h3>
+        <p>Information erasure has a minimum thermodynamic cost, linking every computation to the physical world. Every self-modification cycle pays this cost. Retained modifications are thermodynamically cheaper than erased ones — motivating the DGM archive strategy.</p>
+        <div class="physics-formula">E<sub>erase</sub> ≥ k<sub>B</sub> · T · ln(2) ≈ 2.87 × 10<sup>-21</sup> J</div>
+      </div>
+
+      <div class="physics-card reveal reveal-delay-3">
+        <span class="icon-large">∞</span>
+        <span class="scientist">Kolmogorov · Chaitin · Solomonoff</span>
+        <h3>Algorithmic Incompressibility</h3>
+        <p>No program produces a string with fewer bits than its Kolmogorov complexity K(s). As the agent grows more capable, K(A<sub>t</sub>) increases monotonically. This sets the deepest theoretical ceiling on self-improvement — formalized as Failure Regime FR-3.</p>
+        <div class="physics-formula">K(A<sub>t+1</sub>) ≥ K(A<sub>t</sub>) − O(log t)</div>
+      </div>
+    </div>
+
+    <!-- Thermodynamic vs AE comparison -->
+    <div class="reveal" style="margin-top:48px">
+      <div class="card" style="padding:48px">
+        <div style="display:grid;grid-template-columns:1fr auto 1fr;gap:40px;align-items:center">
+          <div>
+            <div class="label label--amber" style="margin-bottom:12px">THERMODYNAMIC EFFICIENCY</div>
+            <div style="font-family:var(--mono);font-size:22px;color:var(--amber);margin-bottom:12px">
+              η<sub>Carnot</sub> = 1 − T<sub>cold</sub>/T<sub>hot</sub>
+            </div>
+            <p style="font-size:13px;color:var(--dim);line-height:1.7">Bounded above. Applies to closed systems converting energy. Assumes fixed architecture and static resource constraints. Cannot exceed the Carnot limit.</p>
+          </div>
+
+          <div style="text-align:center">
+            <div style="font-size:32px;color:var(--dimmer)">≠</div>
+            <div class="label" style="margin-top:8px">DIFFERENT<br/>DOMAIN</div>
+          </div>
+
+          <div>
+            <div class="label label--ice" style="margin-bottom:12px">ADAPTIVE EFFICIENCY</div>
+            <div style="font-family:var(--mono);font-size:22px;color:var(--ice);margin-bottom:12px">
+              AE(t) = dC(t) / dt
+            </div>
+            <p style="font-size:13px;color:var(--dim);line-height:1.7">Unbounded above (resource-constrained in practice). Applies to open systems exchanging free energy. Measures rate of structural self-improvement. No Carnot-like ceiling.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════════════════════
+     THE MACHINE — ARCHITECTURE
+═══════════════════════════════════════════════════════════ -->
+<section id="machine" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-number">03 — SYSTEM ARCHITECTURE</div>
+      <h2 class="section-title">The Self-Evolving<br/>Machine</h2>
+      <p class="section-desc">A closed-loop system of six functional layers. Information flows from environmental input through the DGM cognitive core, through the AE evaluation gate, to the physical substrate, back through the safety monitor.</p>
+    </div>
+
+    <div class="machine-grid">
+      <div class="machine-visual reveal reveal-delay-1">
+        <div class="machine-diagram">
+          <!-- Live status panel -->
+          <div class="arch-live-panel">
+            <div class="arch-live-item">
+              <span class="arch-live-label">LIVE AE(t)</span>
+              <span class="arch-live-value" id="live-ae">0.00</span>
+            </div>
+            <div class="arch-live-item">
+              <span class="arch-live-label">C(t)</span>
+              <span class="arch-live-value" style="color:var(--amber)" id="live-ct">8.5</span>
+            </div>
+            <div class="arch-live-item" style="flex:1">
+              <span class="arch-live-label">CURRENT STEP</span>
+              <span class="cycle-step-display" id="cycle-step">Initialising...</span>
+            </div>
+          </div>
+
+          <!-- SVG Architecture Diagram -->
+          <svg class="arch-svg" viewBox="0 0 440 580" fill="none" xmlns="http://www.w3.org/2000/svg" style="margin-top:20px">
+            <defs>
+              <marker id="arrow" markerWidth="8" markerHeight="6" refX="6" refY="3" orient="auto">
+                <polygon points="0 0, 8 3, 0 6" fill="rgba(77,200,255,0.5)"/>
+              </marker>
+              <filter id="glow">
+                <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+                <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+              </filter>
+            </defs>
+
+            <!-- Layer 1: Environmental Input -->
+            <rect x="100" y="10" width="240" height="44" rx="4" fill="rgba(77,200,255,0.08)" stroke="rgba(77,200,255,0.35)" stroke-width="1"/>
+            <text x="220" y="28" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#4dc8ff" letter-spacing="1">ENVIRONMENTAL STATE</text>
+            <text x="220" y="44" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#565f89">+ Task Signal</text>
+
+            <!-- Arrow down -->
+            <line x1="220" y1="54" x2="220" y2="76" stroke="rgba(77,200,255,0.4)" stroke-width="1" marker-end="url(#arrow)"/>
+
+            <!-- Layer 1: Encoder -->
+            <rect x="100" y="76" width="240" height="44" rx="4" fill="rgba(77,200,255,0.05)" stroke="rgba(77,200,255,0.2)" stroke-width="1"/>
+            <text x="220" y="94" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#eef2f8" letter-spacing="1">STATE ENCODER</text>
+            <text x="220" y="110" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#565f89">Physics-aware embedding</text>
+
+            <!-- Arrow down -->
+            <line x1="220" y1="120" x2="220" y2="142" stroke="rgba(77,200,255,0.4)" stroke-width="1" marker-end="url(#arrow)"/>
+
+            <!-- Middle row: DGM + AE Eval + Archive -->
+            <!-- DGM Left -->
+            <rect x="10" y="142" width="140" height="68" rx="4" fill="rgba(122,162,247,0.08)" stroke="rgba(122,162,247,0.3)" stroke-width="1"/>
+            <text x="80" y="162" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#7aa2f7" letter-spacing="1">DGM CORE</text>
+            <text x="80" y="178" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#565f89">LLM-driven</text>
+            <text x="80" y="192" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#565f89">self-modification</text>
+
+            <!-- AE Evaluator Center -->
+            <rect x="170" y="142" width="100" height="68" rx="4" fill="rgba(77,200,255,0.1)" stroke="rgba(77,200,255,0.5)" stroke-width="1.5" id="ae-node" filter="url(#glow)"/>
+            <text x="220" y="168" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="10" fill="#4dc8ff" letter-spacing="1" font-weight="700">AE</text>
+            <text x="220" y="184" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#4dc8ff">EVALUATOR</text>
+            <text x="220" y="200" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="7" fill="#565f89">dC/dt</text>
+
+            <!-- Archive Right -->
+            <rect x="290" y="142" width="140" height="68" rx="4" fill="rgba(158,206,106,0.06)" stroke="rgba(158,206,106,0.25)" stroke-width="1"/>
+            <text x="360" y="162" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#9ece6a" letter-spacing="1">ARCHIVE</text>
+            <text x="360" y="178" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#565f89">Population store</text>
+            <text x="360" y="192" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#565f89">All variants</text>
+
+            <!-- Arrows: DGM→AE, AE→Archive -->
+            <line x1="150" y1="176" x2="170" y2="176" stroke="rgba(77,200,255,0.4)" stroke-width="1" marker-end="url(#arrow)"/>
+            <line x1="270" y1="176" x2="290" y2="176" stroke="rgba(77,200,255,0.4)" stroke-width="1" marker-end="url(#arrow)"/>
+            <!-- Feedback Archive→DGM -->
+            <path d="M 360 210 Q 360 230 220 230 Q 80 230 80 210" stroke="rgba(158,206,106,0.3)" stroke-width="1" stroke-dasharray="4 3" fill="none" marker-end="url(#arrow)"/>
+
+            <!-- Arrow down from AE -->
+            <line x1="220" y1="210" x2="220" y2="240" stroke="rgba(77,200,255,0.4)" stroke-width="1" marker-end="url(#arrow)"/>
+
+            <!-- Decision: Accept? -->
+            <polygon points="220,240 270,268 220,296 170,268" fill="rgba(240,160,32,0.08)" stroke="rgba(240,160,32,0.4)" stroke-width="1"/>
+            <text x="220" y="264" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#f0a020">Accept?</text>
+            <text x="220" y="278" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#f0a020">AE+</text>
+
+            <!-- YES path left -->
+            <line x1="170" y1="268" x2="120" y2="268" stroke="rgba(34,197,94,0.5)" stroke-width="1" marker-end="url(#arrow)"/>
+            <text x="145" y="262" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#22c55e">YES</text>
+
+            <!-- Update Cognitive State -->
+            <rect x="10" y="296" width="140" height="44" rx="4" fill="rgba(34,197,94,0.06)" stroke="rgba(34,197,94,0.25)" stroke-width="1"/>
+            <text x="80" y="316" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#22c55e">UPDATE STATE</text>
+            <text x="80" y="332" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#565f89">Deploy agent A</text>
+
+            <!-- NO path right -->
+            <line x1="270" y1="268" x2="320" y2="268" stroke="rgba(239,68,68,0.5)" stroke-width="1" marker-end="url(#arrow)"/>
+            <text x="295" y="262" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#ef4444">NO</text>
+
+            <!-- Archive + Revert -->
+            <rect x="290" y="248" width="140" height="44" rx="4" fill="rgba(239,68,68,0.05)" stroke="rgba(239,68,68,0.2)" stroke-width="1"/>
+            <text x="360" y="268" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#ef4444">ARCHIVE</text>
+            <text x="360" y="284" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#565f89">+ Revert</text>
+
+            <!-- Down from Update State -->
+            <line x1="80" y1="340" x2="80" y2="380" stroke="rgba(34,197,94,0.4)" stroke-width="1" marker-end="url(#arrow)"/>
+            <line x1="80" y1="380" x2="200" y2="380" stroke="rgba(77,200,255,0.3)" stroke-width="1" marker-end="url(#arrow)"/>
+
+            <!-- MSRR Physical Substrate -->
+            <rect x="100" y="380" width="240" height="44" rx="4" fill="rgba(187,154,247,0.06)" stroke="rgba(187,154,247,0.2)" stroke-width="1"/>
+            <text x="220" y="398" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#bb9af7">MSRR PHYSICAL SUBSTRATE</text>
+            <text x="220" y="414" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#565f89">Reconfigure on directive</text>
+
+            <!-- Arrow down -->
+            <line x1="220" y1="424" x2="220" y2="450" stroke="rgba(77,200,255,0.4)" stroke-width="1" marker-end="url(#arrow)"/>
+
+            <!-- AE Metric display -->
+            <rect x="130" y="450" width="180" height="36" rx="4" fill="rgba(77,200,255,0.05)" stroke="rgba(77,200,255,0.15)" stroke-width="1"/>
+            <text x="220" y="468" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#4dc8ff">AE(t) = dC(t)/dt</text>
+            <text x="220" y="482" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#565f89">Capability Metric</text>
+
+            <!-- Arrow down -->
+            <line x1="220" y1="486" x2="220" y2="508" stroke="rgba(77,200,255,0.4)" stroke-width="1" marker-end="url(#arrow)"/>
+
+            <!-- Safety Monitor -->
+            <rect x="60" y="508" width="320" height="52" rx="4" fill="rgba(34,197,94,0.07)" stroke="rgba(34,197,94,0.35)" stroke-width="1.5"/>
+            <text x="220" y="530" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="9" fill="#22c55e" letter-spacing="1">SAFETY MONITOR</text>
+            <text x="220" y="548" text-anchor="middle" font-family="JetBrains Mono,monospace" font-size="8" fill="#565f89">Alignment Constraint + Kill-Switch + Resource Bound</text>
+
+            <!-- Feedback loop arrow from safety back up -->
+            <path d="M 380 534 Q 430 534 430 300 Q 430 76 380 76" stroke="rgba(34,197,94,0.15)" stroke-width="1" stroke-dasharray="3 4" fill="none"/>
+            <text x="436" y="300" font-family="JetBrains Mono,monospace" font-size="8" fill="#22c55e" transform="rotate(90,436,300)">FEEDBACK LOOP</text>
+
+            <!-- Pulse animation on AE node -->
+            <circle cx="220" cy="176" r="60" stroke="rgba(77,200,255,0.06)" stroke-width="1" fill="none">
+              <animate attributeName="r" values="50;70;50" dur="3s" repeatCount="indefinite"/>
+              <animate attributeName="opacity" values="0.3;0;0.3" dur="3s" repeatCount="indefinite"/>
+            </circle>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Layers list -->
+      <div class="layers-list reveal reveal-delay-2">
+        <div class="layer-item" data-layer="layer1">
+          <div class="layer-num">L1</div>
+          <div>
+            <div class="layer-name">Environmental State Encoder</div>
+            <div class="layer-desc">Physics-aware embeddings: geometric constraints, energy budgets, material properties, task difficulty estimates.</div>
+          </div>
+        </div>
+
+        <div class="layer-item" data-layer="layer2">
+          <div class="layer-num">L2</div>
+          <div>
+            <div class="layer-name">DGM Cognitive Core</div>
+            <div class="layer-desc">Foundation language model generating candidate modifications to the agent's own codebase. Open-ended archive mode for second-order self-improvement.</div>
+          </div>
+        </div>
+
+        <div class="layer-item" data-layer="layer3">
+          <div class="layer-num">L3</div>
+          <div>
+            <div class="layer-name">AE Evaluator</div>
+            <div class="layer-desc">Computes AE(t) = dC(t)/dt by running the modified agent on benchmarks. Accepts modifications only when ΔAE > 0.</div>
+          </div>
+        </div>
+
+        <div class="layer-item" data-layer="layer4">
+          <div class="layer-num">L4</div>
+          <div>
+            <div class="layer-name">Agent Archive</div>
+            <div class="layer-desc">All variants — successful and unsuccessful — stored with metadata. Enables diversity for second-order improvement. Thermodynamically optimal over deletion.</div>
+          </div>
+        </div>
+
+        <div class="layer-item" data-layer="layer5">
+          <div class="layer-num">L5</div>
+          <div>
+            <div class="layer-name">Physical Substrate (MSRR)</div>
+            <div class="layer-desc">Modular Self-Reconfiguring Robotics interface for embodied implementations. Morphological directives evaluated for physical feasibility before execution.</div>
+          </div>
+        </div>
+
+        <div class="layer-item" data-layer="layer6">
+          <div class="layer-num">L6</div>
+          <div>
+            <div class="layer-name">Safety Monitor (Embedded)</div>
+            <div class="layer-desc">Resource bounds (C<sub>max</sub>), alignment constraints (objective integrity), stability constraints from the theorem — embedded <em>inside</em> the loop, not external.</div>
+          </div>
+        </div>
+
+        <div id="layer-detail" style="display:flex;flex-direction:column;gap:6px">
+          <div class="detail-label" style="color:var(--dim)">SELECT A LAYER ABOVE</div>
+          <div class="detail-name" style="color:var(--dim)">Click any layer to view details</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════════════════════
+     THE AE METRIC
+═══════════════════════════════════════════════════════════ -->
+<section id="metric" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-number">04 — THE AE METRIC</div>
+      <h2 class="section-title">Adaptive Efficiency:<br/>A Formal Definition</h2>
+    </div>
+
+    <div class="metric-equation reveal">
+      <div class="metric-equation-display">
+        <span class="eq-part eq-lhs">AE(t)</span>
+        <span class="eq-part eq-equals">=</span>
+        <span class="eq-fraction">
+          <span class="eq-fraction-num">dC(t)</span>
+          <div class="eq-fraction-line"></div>
+          <span class="eq-fraction-den">dt</span>
+        </span>
+      </div>
+      <p class="metric-desc-text">
+        The instantaneous rate of change of the Capability Function. Mechanism-agnostic. Applies to software agents, biological organisms, or any open system whose internal structure is subject to modification.
+      </p>
+    </div>
+
+    <!-- Stochastic model -->
+    <div class="card reveal reveal-delay-1" style="margin-top:48px;padding:48px">
+      <div class="label label--ice" style="margin-bottom:16px">STOCHASTIC MODEL WITH PHYSICAL CONSTRAINTS</div>
+      <div style="font-family:var(--mono);font-size:clamp(12px,1.8vw,16px);color:var(--white);line-height:2;overflow-x:auto;background:rgba(0,0,0,0.4);padding:24px;border-radius:var(--r);border-left:2px solid var(--ice)">
+        C(t+1) = C(t) + F(t) · [<span style="color:var(--ice)">λ<sub>eff</sub></span> · C(t) · (1 − C(t)/<span style="color:var(--amber)">C<sub>max</sub></span>) − <span style="color:#bb9af7">δ<sub>K</sub>(t)</span>] + <span style="color:var(--red)">σ · C(t) · ξ(t)</span>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:28px">
+        <div style="font-size:12px;color:var(--dim)"><span style="font-family:var(--mono);color:var(--ice)">λ<sub>eff</sub></span> = α·λ<sub>cog</sub> + β·λ<sub>phys</sub> — effective improvement rate</div>
+        <div style="font-size:12px;color:var(--dim)"><span style="font-family:var(--mono);color:var(--amber)">C<sub>max</sub></span> — resource saturation ceiling</div>
+        <div style="font-size:12px;color:var(--dim)"><span style="font-family:var(--mono);color:#bb9af7">δ<sub>K</sub>(t)</span> — algorithmic incompressibility correction</div>
+        <div style="font-size:12px;color:var(--dim)"><span style="font-family:var(--mono);color:var(--red)">σ · ξ(t)</span> — Gaussian noise (N(0,1))</div>
+        <div style="font-size:12px;color:var(--dim)"><span style="font-family:var(--mono);color:var(--green)">F(t)</span> — Bernoulli(1 − p<sub>fail</sub>) failure indicator</div>
+      </div>
+    </div>
+
+    <!-- AE vs Static metrics comparison -->
+    <div class="metric-compare">
+      <div class="compare-col old reveal reveal-delay-1">
+        <span class="compare-tag">EXISTING METRICS — INSUFFICIENT</span>
+        <div class="compare-title">What's Wrong with<br/>Current Metrics?</div>
+        <div class="compare-items">
+          <div class="compare-item">Presuppose a fixed hypothesis class H — cannot measure expanding H</div>
+          <div class="compare-item">Regret bounds measure gap to best fixed strategy — not meaningful when strategy space evolves</div>
+          <div class="compare-item">Benchmark accuracy is a static snapshot — useless for dynamic self-improvement</div>
+          <div class="compare-item">Thermodynamic efficiency has a Carnot ceiling — irrelevant to cognitive systems</div>
+          <div class="compare-item">Computational efficiency measures static resource use — not structural change</div>
+        </div>
+      </div>
+
+      <div class="compare-col new reveal reveal-delay-2">
+        <span class="compare-tag">ADAPTIVE EFFICIENCY — THE SOLUTION</span>
+        <div class="compare-title">AE: The Natural Metric<br/>for Self-Improving Systems</div>
+        <div class="compare-items">
+          <div class="compare-item">Defined over systems where the hypothesis class H evolves — not assumed fixed</div>
+          <div class="compare-item">Measures rate of structural self-improvement — not performance within fixed architecture</div>
+          <div class="compare-item">Uses dynamic benchmark suite B(t) — prevents saturation on fixed distribution</div>
+          <div class="compare-item">No Carnot-like ceiling — bounded only by resources, noise, and information theory</div>
+          <div class="compare-item">Grounded in non-equilibrium thermodynamics, Landauer, and Kolmogorov theory</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════════════════════
+     THEOREM
+═══════════════════════════════════════════════════════════ -->
+<section id="theorem" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-number">05 — THE THEOREM</div>
+      <h2 class="section-title">Adaptive Efficiency<br/>Growth Theorem</h2>
+      <p class="section-desc">Necessary and sufficient conditions for sustained positive AE, with explicit failure regimes and saturation bounds.</p>
+    </div>
+
+    <div class="theorem-box reveal">
+      <div class="theorem-glow"></div>
+
+      <div class="theorem-title">Adaptive Efficiency Growth Theorem</div>
+
+      <div class="theorem-condition">
+        <span class="condition-label">NECESSARY CONDITION — for 𝔼[AE(t)] > 0</span>
+        <div class="condition-formula">
+          <span class="var">λ<sub>eff</sub></span> · C(t) · (1 − C(t)/<span class="var">C<sub>max</sub></span>)
+          <span class="op"> > </span>
+          δ<sub>K</sub>(t) + p<sub>fail</sub> · μ<sub>fail</sub> · C(t)
+        </div>
+      </div>
+
+      <div class="theorem-condition">
+        <span class="condition-label" style="color:var(--ice)">SUFFICIENT CONDITION — for sustained 𝔼[AE(t)] > 0 over [0, T]</span>
+        <div class="condition-formula" style="border-left-color:var(--ice)">
+          <span class="var">λ<sub>eff</sub></span>
+          <span class="op"> > </span>
+          (σ²/2) + p<sub>fail</sub> · μ<sub>fail</sub> + δ<sub>K,max</sub> / C<sub>0</sub>
+        </div>
+      </div>
+
+      <div class="theorem-condition" style="margin-top:32px">
+        <span class="condition-label" style="color:var(--green)">CAPABILITY FUNCTION — composite metric</span>
+        <div class="condition-formula" style="border-left-color:var(--green)">
+          C(t) = α · C<sub>cog</sub>(t) + β · C<sub>phys</sub>(t),
+          <span class="op">  where  </span>
+          α + β = 1, α = 0.7, β = 0.3
+        </div>
+      </div>
+
+      <!-- Failure Regimes -->
+      <div class="failure-regimes">
+        <div class="regime-card noise">
+          <span class="regime-label">FR-1</span>
+          <div class="regime-title">Noise Dominance</div>
+          <p class="regime-desc">Analog of the order-disorder phase transition in spin glasses. Below a critical signal-to-noise ratio, no improving state is stable.</p>
+          <div class="regime-condition">σ²/2 > λ<sub>eff</sub> − p<sub>fail</sub>·μ<sub>fail</sub></div>
+        </div>
+
+        <div class="regime-card saturation">
+          <span class="regime-label">FR-2</span>
+          <div class="regime-title">Resource Saturation</div>
+          <p class="regime-desc">Logistic growth ceiling. As C(t) → C<sub>max</sub>, the improvement gradient shrinks to zero. More compute delays but never eliminates this regime.</p>
+          <div class="regime-condition">C(t) → C<sub>max</sub>  ⟹  AE(t) → −δ<sub>K</sub>(t) &lt; 0</div>
+        </div>
+
+        <div class="regime-card incompressibility">
+          <span class="regime-label">FR-3</span>
+          <div class="regime-title">Algorithmic Incompressibility</div>
+          <p class="regime-desc">The deepest failure mode. Grounded in Chaitin-Kolmogorov theory. Requires second-order self-improvement of the modification strategy itself to escape.</p>
+          <div class="regime-condition">δ<sub>K</sub>(t) ≥ λ<sub>eff</sub>·C(t)·(1−C(t)/C<sub>max</sub>)</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════════════════════
+     SIMULATION RESULTS
+═══════════════════════════════════════════════════════════ -->
+<section id="simulation" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-number">06 — EXPERIMENTAL RESULTS</div>
+      <h2 class="section-title">Monte Carlo Simulation<br/>&amp; Prototype Results</h2>
+      <p class="section-desc">Three-way statistical comparison with 1,000 independent runs. p &lt; 0.001 across all metrics.</p>
+    </div>
+
+    <!-- Stats row -->
+    <div class="sim-stats-row">
+      <div class="sim-stat reveal reveal-delay-1">
+        <div class="sim-stat-value ice" data-counter data-target="890" data-suffix="">0</div>
+        <div class="sim-stat-label">SEM Final C(t=100)<br/>vs RL: ~62, Static: 8.5</div>
+      </div>
+      <div class="sim-stat reveal reveal-delay-2">
+        <div class="sim-stat-value amber" data-counter data-target="91" data-suffix=".3%">0%</div>
+        <div class="sim-stat-label">Runs with Sustained<br/>Positive AE</div>
+      </div>
+      <div class="sim-stat reveal reveal-delay-3">
+        <div class="sim-stat-value green" data-counter data-target="24" data-suffix="">0</div>
+        <div class="sim-stat-label">Median Cycles to<br/>10× Initial Capability</div>
+      </div>
+      <div class="sim-stat reveal reveal-delay-4">
+        <div class="sim-stat-value white" data-counter data-target="94" data-suffix=".1%">0%</div>
+        <div class="sim-stat-label">Failure Recovery<br/>Rate (SEM)</div>
+      </div>
+    </div>
+
+    <!-- Chart 1: Capability Trajectories -->
+    <div class="chart-container reveal">
+      <div class="chart-title">STOCHASTIC SIMULATION RESULTS — N = 1,000 MONTE CARLO RUNS</div>
+      <div class="chart-legend">
+        <div class="legend-item"><div class="legend-dot" style="background:#4dc8ff"></div>SEM Agent (median + 10th–90th pct band)</div>
+        <div class="legend-item"><div class="legend-dot" style="background:#f0a020"></div>RL Baseline</div>
+        <div class="legend-item"><div class="legend-dot" style="background:#3d4558"></div>Static Baseline</div>
+      </div>
+      <canvas id="chart-capability"></canvas>
+    </div>
+
+    <!-- Chart 2 + 3 row -->
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px">
+      <div class="chart-container reveal reveal-delay-1">
+        <div class="chart-title">ADAPTIVE EFFICIENCY OVER TIME — SEM vs BASELINES</div>
+        <div class="chart-legend">
+          <div class="legend-item"><div class="legend-dot" style="background:#4dc8ff"></div>SEM AE(t)</div>
+          <div class="legend-item"><div class="legend-dot" style="background:#ef4444"></div>AE = 0 threshold</div>
+        </div>
+        <canvas id="chart-ae"></canvas>
+      </div>
+
+      <div class="chart-container reveal reveal-delay-2">
+        <div class="chart-title">PROTOTYPE LEARNING CURVE — 50 ITERATIONS, 5 RUNS</div>
+        <div class="chart-legend">
+          <div class="legend-item"><div class="legend-dot" style="background:#4dc8ff"></div>SEM (self-modifying)</div>
+          <div class="legend-item"><div class="legend-dot" style="background:#ef4444"></div>Static (no modification)</div>
+        </div>
+        <canvas id="chart-prototype"></canvas>
+      </div>
+    </div>
+
+    <!-- Results Table -->
+    <div class="reveal" style="margin-top:40px;overflow-x:auto;border-radius:var(--r2);border:1px solid var(--border)">
+      <table class="results-table">
+        <thead>
+          <tr>
+            <th>Metric</th>
+            <th>SEM (Median)</th>
+            <th>RL Baseline</th>
+            <th>Static Baseline</th>
+            <th>p-value (SEM vs RL)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Final C(t=100)</td>
+            <td class="val-ice">~890</td>
+            <td class="val-amber">~62</td>
+            <td class="val-dim">~8.5</td>
+            <td class="val-green">&lt; 0.001</td>
+          </tr>
+          <tr>
+            <td>Mean AE over [50,100]</td>
+            <td class="val-ice">28.4</td>
+            <td class="val-amber">0.41</td>
+            <td class="val-dim">~0</td>
+            <td class="val-green">&lt; 0.001</td>
+          </tr>
+          <tr>
+            <td>Runs with sustained AE &gt; 0</td>
+            <td class="val-ice">91.3%</td>
+            <td class="val-amber">38.2%</td>
+            <td class="val-dim">0%</td>
+            <td class="val-green">&lt; 0.001</td>
+          </tr>
+          <tr>
+            <td>Median cycles to 10× C(0)</td>
+            <td class="val-ice">24</td>
+            <td class="val-amber">&gt;100</td>
+            <td class="val-dim">Never</td>
+            <td class="val-dim">—</td>
+          </tr>
+          <tr>
+            <td>Failure recovery rate</td>
+            <td class="val-ice">94.1%</td>
+            <td class="val-dim">N/A</td>
+            <td class="val-dim">N/A</td>
+            <td class="val-dim">—</td>
+          </tr>
+          <tr>
+            <td>Prototype: task success (iter 0)</td>
+            <td class="val-ice">38.2%</td>
+            <td class="val-dim">—</td>
+            <td class="val-amber">38.2%</td>
+            <td class="val-dim">—</td>
+          </tr>
+          <tr>
+            <td>Prototype: task success (iter 50)</td>
+            <td class="val-green">78.4% (+105%)</td>
+            <td class="val-dim">—</td>
+            <td class="val-amber">38.2% (0%)</td>
+            <td class="val-green">&lt; 0.001</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p style="font-size:11px;color:var(--dimmer);margin-top:12px;font-family:var(--mono)">
+      p-values from two-sided Mann-Whitney U test. N = 1,000 Monte Carlo runs.
+    </p>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════════════════════
+     PSEUDOCODE
+═══════════════════════════════════════════════════════════ -->
+<section id="pseudocode" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-number">07 — ALGORITHM</div>
+      <h2 class="section-title">SEM Self-Evolution<br/>Loop — Pseudocode</h2>
+    </div>
+
+    <div class="code-window reveal">
+      <div class="code-titlebar">
+        <div class="traffic-dot td-red"></div>
+        <div class="traffic-dot td-yellow"></div>
+        <div class="traffic-dot td-green"></div>
+        <span class="code-filename">algorithm_1_sem_evolution_loop.py</span>
+      </div>
+      <div class="code-body">
+        <pre><span class="comment"># Algorithm 1: SEM Self-Evolution Loop
+# INPUT: Agent A_0, Benchmark B, Resource budget R, Constraints S
+# OUTPUT: Agent A_T with higher AE than A_0</span>
+
+<span class="keyword">def</span> <span class="function">sem_self_evolution</span>(A_0, B, R, S):
+    <span class="variable">A</span>        = A_0
+    <span class="variable">Archive</span>  = {A_0}
+    <span class="variable">C_prev</span>   = <span class="function">evaluate</span>(A, B)
+    <span class="variable">t</span>        = <span class="number">0</span>
+
+    <span class="keyword">while</span> t &lt; T <span class="keyword">and</span> resources_used &lt; R:
+
+        <span class="comment"># Layer 1: Encode environmental state</span>
+        <span class="variable">state</span> = <span class="function">encode</span>(task_signal, sensor_data)
+
+        <span class="comment"># Layer 2: DGM proposes modification</span>
+        <span class="variable">A_cand</span> = <span class="function">DGM_core.propose</span>(A, state, Archive)
+
+        <span class="comment"># Layer 6: Safety monitor filters before evaluation</span>
+        <span class="keyword">if</span> <span class="function">safety_monitor.violates</span>(A_cand, S, R):
+            Archive.<span class="function">add</span>(A_cand, <span class="string">"rejected"</span>)
+            <span class="keyword">continue</span>
+
+        <span class="comment"># Layer 3: Compute AE(t) = dC/dt</span>
+        <span class="variable">C_new</span>  = <span class="function">evaluate</span>(A_cand, B)
+        <span class="variable">AE_new</span> = (C_new - C_prev) / delta_t
+
+        <span class="keyword">if</span> AE_new <span class="operator">&gt;</span> <span class="number">0</span>:
+            <span class="comment"># Accept: positive adaptive efficiency</span>
+            A        = A_cand
+            C_prev   = C_new
+            Archive.<span class="function">add</span>(A_cand, <span class="string">"accepted"</span>)
+        <span class="keyword">else</span>:
+            <span class="comment"># Archive suboptimal variant — thermodynamically cheaper than deletion</span>
+            Archive.<span class="function">add</span>(A_cand, <span class="string">"suboptimal"</span>)
+            A = <span class="function">best_from_archive</span>(Archive)
+
+        <span class="comment"># Advance benchmark difficulty (prevents benchmark saturation)</span>
+        B = B.<span class="function">advance_difficulty</span>(C_prev)
+
+        <span class="comment"># Layer 5: Physical substrate if embodied task</span>
+        <span class="keyword">if</span> <span class="function">physical_needed</span>(state):
+            MSRR.<span class="function">execute</span>(A.morphological_directive)
+
+        t <span class="operator">+=</span> <span class="number">1</span>
+
+    <span class="keyword">return</span> A  <span class="comment"># Agent with highest AE in Archive</span></pre>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════════════════════
+     RELATED WORK TABLE
+═══════════════════════════════════════════════════════════ -->
+<section id="related" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-number">08 — RELATED WORK</div>
+      <h2 class="section-title">How the SEM Compares<br/>to Prior Frameworks</h2>
+    </div>
+
+    <div class="comparison-table-wrap reveal">
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th>Framework</th>
+            <th>Self-Modifies?</th>
+            <th>Metric</th>
+            <th>Physical Grounding</th>
+            <th>Failure Analysis</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Gödel Machine [1]</td>
+            <td><span class="partial">Partial (proof-gated)</span></td>
+            <td>Expected utility</td>
+            <td><span class="cross">None</span></td>
+            <td><span class="cross">None</span></td>
+          </tr>
+          <tr>
+            <td>Darwin-Gödel Machine [2]</td>
+            <td><span class="tick">Yes (empirical)</span></td>
+            <td>Benchmark score</td>
+            <td><span class="cross">None</span></td>
+            <td><span class="cross">None</span></td>
+          </tr>
+          <tr>
+            <td>AutoML / NAS [3,4]</td>
+            <td><span class="partial">Architecture only</span></td>
+            <td>Task accuracy</td>
+            <td><span class="cross">None</span></td>
+            <td><span class="cross">None</span></td>
+          </tr>
+          <tr>
+            <td>Meta-Learning (MAML) [5]</td>
+            <td><span class="partial">Learning rate only</span></td>
+            <td>Fast adaptation</td>
+            <td><span class="cross">None</span></td>
+            <td><span class="cross">None</span></td>
+          </tr>
+          <tr>
+            <td>Dissipative Structures [7]</td>
+            <td><span class="tick">Physical only</span></td>
+            <td>Entropy production</td>
+            <td><span class="tick">Full</span></td>
+            <td><span class="partial">Partial</span></td>
+          </tr>
+          <tr class="highlighted">
+            <td><strong>SEM — This Work</strong></td>
+            <td><span class="tick">Full cognitive loop</span></td>
+            <td><span class="tick">Adaptive Efficiency</span></td>
+            <td><span class="tick">Thermodynamic + Info-Theoretic</span></td>
+            <td><span class="tick">Complete Theorem</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════════════════════
+     INTERACTIVE AE CALCULATOR
+═══════════════════════════════════════════════════════════ -->
+<section id="calculator" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-number">09 — INTERACTIVE</div>
+      <h2 class="section-title">AE Theorem<br/>Calculator</h2>
+      <p class="section-desc">Adjust parameters and watch the theorem conditions evaluate in real time. Check whether your system satisfies sufficient conditions for sustained positive AE.</p>
+    </div>
+
+    <div id="ae-calculator" class="calc-wrapper reveal">
+      <div class="calc-header">
+        <div class="calc-title-area">
+          <div class="calc-emblem">AE</div>
+          <div>
+            <div class="calc-title">ADAPTIVE EFFICIENCY THEOREM CHECKER</div>
+            <div class="calc-subtitle">Interactive parameter space explorer</div>
+          </div>
+        </div>
+        <div class="calc-presets">
+          <button class="preset-btn active" data-preset="paper">Paper Params</button>
+          <button class="preset-btn" data-preset="aggressive">Aggressive</button>
+          <button class="preset-btn" data-preset="noisy">High Noise</button>
+          <button class="preset-btn" data-preset="minimal">Minimal</button>
+        </div>
+      </div>
+
+      <div class="calc-body">
+        <!-- INPUTS -->
+        <div class="calc-inputs">
+          <div class="slider-group">
+            <div class="slider-top">
+              <span class="slider-label">λ_cog — Cognitive Improvement Rate</span>
+              <span class="slider-val" id="val-lambda-cog">0.050</span>
+            </div>
+            <input type="range" id="slider-lambda-cog" min="0.001" max="0.15" step="0.001" value="0.05"/>
+            <div class="slider-desc">DGM loop effectiveness per cycle</div>
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-top">
+              <span class="slider-label">λ_phys — Physical Improvement Rate</span>
+              <span class="slider-val" id="val-lambda-phys">0.030</span>
+            </div>
+            <input type="range" id="slider-lambda-phys" min="0.001" max="0.10" step="0.001" value="0.03"/>
+            <div class="slider-desc">MSRR reconfiguration effectiveness</div>
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-top">
+              <span class="slider-label">α — Cognitive Weight</span>
+              <span class="slider-val" id="val-alpha">0.70</span>
+            </div>
+            <input type="range" id="slider-alpha" min="0.1" max="0.9" step="0.05" value="0.70"/>
+            <div class="slider-desc">β = 1 − α (physical weight). Paper: α = 0.7</div>
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-top">
+              <span class="slider-label">σ — Noise Amplitude</span>
+              <span class="slider-val" id="val-sigma">0.08</span>
+            </div>
+            <input type="range" id="slider-sigma" min="0.01" max="0.40" step="0.01" value="0.08"/>
+            <div class="slider-desc">Stochastic evaluation variance. FR-1 risk when σ²/2 &gt; λ_eff</div>
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-top">
+              <span class="slider-label">p_fail — Failure Probability</span>
+              <span class="slider-val" id="val-pfail">0.07</span>
+            </div>
+            <input type="range" id="slider-pfail" min="0.0" max="0.40" step="0.01" value="0.07"/>
+            <div class="slider-desc">Probability of regressive modification</div>
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-top">
+              <span class="slider-label">C₀ — Initial Capability</span>
+              <span class="slider-val" id="val-C0">8.5</span>
+            </div>
+            <input type="range" id="slider-C0" min="1" max="100" step="0.5" value="8.5"/>
+            <div class="slider-desc">Baseline performance on dynamic task suite</div>
+          </div>
+
+          <div class="slider-group">
+            <div class="slider-top">
+              <span class="slider-label">C_max — Resource Saturation Ceiling</span>
+              <span class="slider-val" id="val-Cmax">4000</span>
+            </div>
+            <input type="range" id="slider-Cmax" min="100" max="10000" step="100" value="4000"/>
+            <div class="slider-desc">Computational resource upper bound</div>
+          </div>
+        </div>
+
+        <!-- RESULTS -->
+        <div class="calc-results">
+          <div class="result-verdict">
+            <div class="result-verdict-text" id="calc-verdict">Computing...</div>
+            <div class="result-regime" id="calc-regime">—</div>
+          </div>
+
+          <div class="result-theorem-check" id="calc-theorem-check">
+            Evaluating sufficient condition...
+          </div>
+
+          <div class="result-metrics">
+            <div class="result-metric">
+              <span class="result-metric-label">λ_EFF (α·λcog + β·λphys)</span>
+              <span class="result-metric-value" id="calc-lambda-eff">—</span>
+            </div>
+            <div class="result-metric">
+              <span class="result-metric-label">SAFETY MARGIN</span>
+              <span class="result-metric-value" id="calc-margin">—</span>
+            </div>
+            <div class="result-metric">
+              <span class="result-metric-label">SUFFICIENT LHS (λ_eff)</span>
+              <span class="result-metric-value" id="calc-lhs">—</span>
+            </div>
+            <div class="result-metric">
+              <span class="result-metric-label">SUFFICIENT RHS (threshold)</span>
+              <span class="result-metric-value" id="calc-rhs">—</span>
+            </div>
+            <div class="result-metric">
+              <span class="result-metric-label">PROJECTED C(t=50)</span>
+              <span class="result-metric-value" id="calc-projected">—</span>
+            </div>
+            <div class="result-metric">
+              <span class="result-metric-label">CYCLES TO 10× C₀</span>
+              <span class="result-metric-value" id="calc-10x">—</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════════════════════
+     ALIGNMENT + SAFETY
+═══════════════════════════════════════════════════════════ -->
+<section id="alignment" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-number">10 — ALIGNMENT & SAFETY</div>
+      <h2 class="section-title">Safety as a<br/>Thermodynamic Constraint</h2>
+      <p class="section-desc">The standard approach to AI safety treats alignment as an external constraint added post-hoc. The SEM embeds safety constraints as thermodynamic bounds inside the evolution loop.</p>
+    </div>
+
+    <div class="card reveal" style="padding:48px;margin-bottom:40px;border-color:rgba(34,197,94,0.2);background:rgba(34,197,94,0.02)">
+      <div class="label" style="color:#22c55e;margin-bottom:16px">CORE PRINCIPLE</div>
+      <p class="abstract-text" style="font-size:18px;max-width:760px">
+        A self-modifying system that can modify its safety constraints is thermodynamically equivalent to a heat engine that can modify the Carnot limit: the constraint is only meaningful if it is
+        <span style="color:#22c55e;font-style:italic">physically embedded</span>, not if it is logically appended.
+      </p>
+    </div>
+
+    <div class="safety-grid">
+      <div class="safety-card reveal reveal-delay-1">
+        <div class="safety-icon">🔒</div>
+        <div class="safety-title">Resource Constraints</div>
+        <p class="safety-desc">Modifications must not exceed the allocated computational budget. C<sub>max</sub> is enforced as a hard bound — not a soft preference. This is a thermodynamic stability condition, not an engineering preference.</p>
+      </div>
+
+      <div class="safety-card reveal reveal-delay-2">
+        <div class="safety-icon">🎯</div>
+        <div class="safety-title">Alignment Constraints</div>
+        <p class="safety-desc">Modifications must not alter the objective function specification. The benchmark is maintained by a separate, unmodifiable process with read-only agent access — preventing instrumental goal drift (Goodhart's Law mitigation).</p>
+      </div>
+
+      <div class="safety-card reveal reveal-delay-3">
+        <div class="safety-icon">📊</div>
+        <div class="safety-title">Stability Constraints</div>
+        <p class="safety-desc">Modifications must not violate the sufficient condition for sustained positive AE from the theorem. AE is computed over rolling 10-cycle windows — smoothing transient fluctuations that can masquerade as improvement.</p>
+      </div>
+
+      <div class="safety-card reveal reveal-delay-1">
+        <div class="safety-icon">⚠️</div>
+        <div class="safety-title">Runaway Self-Modification</div>
+        <p class="safety-desc">Second-order self-improvement could accelerate modification rates beyond human oversight. Mitigation: maximum modification rate per cycle enforced; second-order modifications require elevated approval thresholds.</p>
+      </div>
+
+      <div class="safety-card reveal reveal-delay-2">
+        <div class="safety-icon">🔄</div>
+        <div class="safety-title">Instrumental Goal Drift</div>
+        <p class="safety-desc">A system maximizing AE may discover that modifying the benchmark increases C(t) more efficiently than genuine performance improvement. Mitigation: benchmark maintained by separate unmodifiable process.</p>
+      </div>
+
+      <div class="safety-card reveal reveal-delay-3">
+        <div class="safety-icon">🏛️</div>
+        <div class="safety-title">Institutional Governance</div>
+        <p class="safety-desc">Mandatory AE monitoring with independent verification. Modification audit trails. Resource consumption caps with hard physical enforcement. Mandatory human review at each order-of-magnitude capability increase.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════════════════════
+     IMPLICATIONS
+═══════════════════════════════════════════════════════════ -->
+<section id="implications" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-number">11 — IMPLICATIONS</div>
+      <h2 class="section-title">What This Changes<br/>for the Future</h2>
+    </div>
+
+    <div class="implications-grid">
+      <div class="impl-card reveal reveal-delay-1">
+        <span class="impl-icon">🌊</span>
+        <div class="impl-title">A Phase Transition in AI Scaling</div>
+        <p class="impl-text">Current LLM scaling laws describe fixed-architecture systems — analogous to equations of state for systems near equilibrium. The AE framework suggests that beyond a certain architectural ceiling, further performance gains require not more compute or data, but a <strong>qualitative phase transition</strong> to self-modifying architectures. Ice to water — not more heat to ice.</p>
+      </div>
+
+      <div class="impl-card reveal reveal-delay-2">
+        <span class="impl-icon">🧬</span>
+        <div class="impl-title">AI as a Dissipative Structure</div>
+        <p class="impl-text">Self-improving AI systems are best understood as <strong>non-equilibrium dissipative structures</strong>, not as conventional optimization problems. The SEM drives toward states of increasing organizational complexity, sustained by continuous import of computational free energy and export of entropy through discarded modifications — like living systems.</p>
+      </div>
+
+      <div class="impl-card reveal reveal-delay-3">
+        <span class="impl-icon">📐</span>
+        <div class="impl-title">Three Failure Regimes as Physical Predictions</div>
+        <p class="impl-text">FR-1 (noise dominance) corresponds to the <strong>disordering transition in spin glasses</strong>. FR-2 (saturation) to the carrying capacity limit in ecological thermodynamics. FR-3 (algorithmic limit) to the Chaitin incompressibility ceiling. These are testable, falsifiable predictions grounded in established physics — not speculation.</p>
+      </div>
+
+      <div class="impl-card reveal reveal-delay-4">
+        <span class="impl-icon">🏗️</span>
+        <div class="impl-title">A Research Program, Not Just a Paper</div>
+        <p class="impl-text">The four contributions — the AE metric, the physical grounding, the theorem, and the experimental validation — constitute <strong>a research program</strong>. Future work: Kolmogorov correction δ<sub>K</sub>(t) first-principles estimation, MSRR physical validation, second-order modification strategy refinement, and institutional governance frameworks.</p>
+      </div>
+    </div>
+
+    <!-- Closing statement -->
+    <div class="card reveal" style="padding:60px;text-align:center;margin-top:64px;background:rgba(77,200,255,0.02);border-color:rgba(77,200,255,0.12)">
+      <div class="label label--ice" style="margin-bottom:24px;display:block;text-align:center">CLOSING STATEMENT</div>
+      <blockquote style="font-family:var(--serif);font-size:clamp(18px,2.5vw,28px);font-weight:300;font-style:italic;line-height:1.65;color:rgba(238,242,248,0.85);max-width:820px;margin:0 auto 32px">
+        "The Second Law tells us the universe tends toward maximum entropy, disorder, equilibrium — the erasure of organized structure. Life, cognition, and intelligence are local, temporary, energy-sustained exceptions. Building machines that can join this project is not merely a technological ambition. It is the continuation of the oldest project in the history of organized matter."
+      </blockquote>
+      <div class="label" style="color:var(--dim);text-align:center">— Adeeb, Khan & Shuvro, 2025</div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════════════════════
+     REFERENCES
+═══════════════════════════════════════════════════════════ -->
+<section id="references" class="section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-number">12 — REFERENCES</div>
+      <h2 class="section-title">Bibliography</h2>
+    </div>
+
+    <div class="ref-list reveal">
+      <div class="ref-item"><div class="ref-num">[1]</div><div class="ref-text">Schmidhuber, J. (2007). Gödel machines: Fully self-referential optimal universal problem solvers. <em>Artificial Intelligence</em>, 171(5-6), 308–316.</div></div>
+      <div class="ref-item"><div class="ref-num">[2]</div><div class="ref-text">Zhang, J., Hu, S., Lu, C., Lange, R., &amp; Clune, J. (2025). Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents. <em>arXiv:2505.22954.</em></div></div>
+      <div class="ref-item"><div class="ref-num">[3]</div><div class="ref-text">Hutter, F., Kotthoff, L., &amp; Vanschoren, J. (Eds.) (2019). <em>AutoML: Methods, Systems, Challenges.</em> Springer.</div></div>
+      <div class="ref-item"><div class="ref-num">[4]</div><div class="ref-text">Zoph, B., &amp; Le, Q. V. (2017). Neural Architecture Search with Reinforcement Learning. <em>ICLR 2017.</em></div></div>
+      <div class="ref-item"><div class="ref-num">[5]</div><div class="ref-text">Finn, C., Abbeel, P., &amp; Levine, S. (2017). Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks. <em>ICML 2017,</em> 1126–1135.</div></div>
+      <div class="ref-item"><div class="ref-num">[6]</div><div class="ref-text">Landauer, R. (1961). Irreversibility and Heat Generation in the Computing Process. <em>IBM Journal of Research and Development,</em> 5(3), 183–191.</div></div>
+      <div class="ref-item"><div class="ref-num">[7]</div><div class="ref-text">Prigogine, I., &amp; Stengers, I. (1984). <em>Order Out of Chaos: Man's New Dialogue with Nature.</em> Bantam Books.</div></div>
+      <div class="ref-item"><div class="ref-num">[8]</div><div class="ref-text">Li, M., &amp; Vitanyi, P. (2008). <em>An Introduction to Kolmogorov Complexity and Its Applications</em> (3rd ed.). Springer.</div></div>
+      <div class="ref-item"><div class="ref-num">[9]</div><div class="ref-text">Holland, J. H. (1975). <em>Adaptation in Natural and Artificial Systems.</em> University of Michigan Press.</div></div>
+      <div class="ref-item"><div class="ref-num">[10]</div><div class="ref-text">Koza, J. R. (1992). <em>Genetic Programming: On the Programming of Computers by Means of Natural Selection.</em> MIT Press.</div></div>
+      <div class="ref-item"><div class="ref-num">[16]</div><div class="ref-text">Bennett, C. H. (1982). The Thermodynamics of Computation: A Review. <em>International Journal of Theoretical Physics,</em> 21(12), 905–940.</div></div>
+      <div class="ref-item"><div class="ref-num">[20]</div><div class="ref-text">Muller, V. C. (2020). Ethics of Artificial Intelligence and Robotics. <em>Stanford Encyclopedia of Philosophy.</em></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════════════════════
+     AUTHOR
+═══════════════════════════════════════════════════════════ -->
+<section id="author">
+  <div class="container">
+    <div class="author-main">
+      <div class="reveal">
+        <div class="author-avatar">
+          <div class="author-avatar-initials">KMA</div>
+        </div>
+      </div>
+
+      <div class="reveal reveal-delay-1">
+        <span class="author-info-label">LEAD AUTHOR & ORIGINAL IDEA</span>
+        <h2 class="author-name">Kazi Mahir<br/>Adeeb</h2>
+        <span class="author-title-text">AI RESEARCHER · DHAKA, BANGLADESH</span>
+
+        <p class="author-bio">
+          Originator of the <strong>Adaptive Efficiency framework</strong> and the <strong>Self-Evolving Machine</strong> concept. Working at the intersection of <em>artificial intelligence, thermodynamics, and information theory</em> — building the theoretical foundations for the next generation of machine intelligence.
+        </p>
+        <p class="author-bio">
+          This research represents <strong>a core idea</strong> that will form the foundation of a future robotics and artificial intelligence startup — a vision to build machines that don't just compute, but <em>evolve</em>.
+        </p>
+
+        <div class="author-tags">
+          <span class="author-tag">ADAPTIVE EFFICIENCY</span>
+          <span class="author-tag">SELF-EVOLVING SYSTEMS</span>
+          <span class="author-tag">NON-EQUILIBRIUM THERMODYNAMICS</span>
+          <span class="author-tag">DARWIN-GÖDEL MACHINE</span>
+          <span class="author-tag">AI SAFETY</span>
+          <span class="author-tag">ROBOTICS</span>
+          <span class="author-tag">OPEN-ENDED LEARNING</span>
+        </div>
+
+        <div class="coauthors">
+          <span class="coauthor-label">CONTRIBUTING AUTHORS</span>
+          <div class="coauthor-list">
+            <div class="coauthor-item"><span>S M Shadman Khan</span> — Co-Author²</div>
+            <div class="coauthor-item"><span>Abuhena Shuvro</span> — Co-Author³</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-copy">
+        © 2025 Kazi Mahir Adeeb, S M Shadman Khan, Abuhena Shuvro. All rights reserved.
+      </div>
+      <div class="footer-links-row">
+        <span class="footer-link" data-scroll="abstract">Abstract</span>
+        <span class="footer-link" data-scroll="theorem">Theorem</span>
+        <span class="footer-link" data-scroll="simulation">Results</span>
+        <span class="footer-link" data-scroll="calculator">Calculator</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CHART.JS ════════════════════════════════════════ -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+
+<!-- ══ LOCAL JS ═══════════════════════════════════════ -->
+<script src="js/background.js"></script>
+<script src="js/nav.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/architecture.js"></script>
+<script src="js/calculator.js"></script>
+
+</body>
+</html>
